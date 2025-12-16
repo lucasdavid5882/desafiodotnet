@@ -1,0 +1,169 @@
+type: collection.insomnia.rest/5.0
+name: My first collection
+meta:
+  id: wrk_06fe032a1e924771909867ed5c94014c
+  created: 1765832839905
+  modified: 1765832839905
+  description: ""
+collection:
+  - url: http://localhost:5000/api/creditos/integrar-credito-constituido
+    name: integrar-credito-constituido
+    meta:
+      id: req_2e3e14e6ffcc49ee940ae4d304d16ef8
+      created: 1765832840008
+      modified: 1765850935783
+      isPrivate: false
+      description: ""
+      sortKey: -1765832840008
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        [
+            {
+                "numeroCredito": "123456",
+                "numeroNfse": "7891011",
+                "dataConstituicao": "2024-02-25",
+                "valorIssqn": 1500.75,
+                "tipoCredito": "ISSQN",
+                "simplesNacional": "Sim",
+                "aliquota": 5,
+                "valorFaturado": 30000,
+                "valorDeducao": 5000,
+                "baseCalculo": 25000
+            },
+            {
+                "numeroCredito": "789012",
+                "numeroNfse": "7891011",
+                "dataConstituicao": "2024-02-26",
+                "valorIssqn": 1200.5,
+                "tipoCredito": "ISSQN",
+                "simplesNacional": "Não",
+                "aliquota": 4.5,
+                "valorFaturado": 25000,
+                "valorDeducao": 4000,
+                "baseCalculo": 21000
+            },
+            {
+                "numeroCredito": "654321",
+                "numeroNfse": "1122334",
+                "dataConstituicao": "2024-01-15",
+                "valorIssqn": 800.5,
+                "tipoCredito": "Outros",
+                "simplesNacional": "Sim",
+                "aliquota": 3.5,
+                "valorFaturado": 20000,
+                "valorDeducao": 3000,
+                "baseCalculo": 17000
+            }
+         ]
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/11.4.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:5000/api/creditos/credito/123456
+    name: getcredito
+    meta:
+      id: req_1997ba6c69a14ae0b1078ccc00467354
+      created: 1765833755669
+      modified: 1765851020320
+      isPrivate: false
+      description: ""
+      sortKey: -1746142842620
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.4.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:5000/api/creditos/7891011
+    name: getnfse
+    meta:
+      id: req_fd823ea65d08410d8f1a56595938a323
+      created: 1765835902811
+      modified: 1765851025295
+      isPrivate: false
+      description: ""
+      sortKey: -1736297843926
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.4.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:5000/self
+    name: self
+    meta:
+      id: req_28894c4fee5f484cadeaa30fbc8add8a
+      created: 1765842922944
+      modified: 1765842954993
+      isPrivate: false
+      description: ""
+      sortKey: -1731375344579
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.4.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:5000/ready
+    name: ready
+    meta:
+      id: req_5abb91c13097460a9bd013e71fdc1947
+      created: 1765842964960
+      modified: 1765842967694
+      isPrivate: false
+      description: ""
+      sortKey: -1728914094905.5
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/11.4.0
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_afff163a1a714a1b0e885440387e9bcc4c41fc9c
+    created: 1765832839911
+    modified: 1765832839911
+environments:
+  name: Base Environment
+  meta:
+    id: env_afff163a1a714a1b0e885440387e9bcc4c41fc9c
+    created: 1765832839908
+    modified: 1765832839908
+    isPrivate: false
