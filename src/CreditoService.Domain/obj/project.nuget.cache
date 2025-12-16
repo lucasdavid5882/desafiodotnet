@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "/oTxTf7mDFAmJhqSsiB2SFq/TjdVzLFUSuBAs6wrj/VcUy3kCAp7qSKszLYPh3GQzW0aPN/YsvZConNsPgw+lQ==",
+  "dgSpecHash": "5bHcPRpHksT1qaUpBYjtv/oWwnS4dZSCo3qXBOirg4/WQdmAprNe1TRCe27nuDptNZPBxMfM60RcX/JXj2i0jw==",
   "success": true,
-  "projectFilePath": "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Domain\\CreditoService.Domain.csproj",
+  "projectFilePath": "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Domain\\CreditoService.Domain.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

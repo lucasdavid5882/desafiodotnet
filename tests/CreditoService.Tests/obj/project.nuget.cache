@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "xIYM0PGL8bLBcAfpJ7sObJefAddWk9sHGdy9dA1hPoZMWDRp+dWEZGimgaSyQKlqtKRW6Rdi1qgGBIwx10U7fQ==",
+  "dgSpecHash": "6tIPejY4xO0A4vkKHjd0X0UDJ/iemjq4KH7rMNOkxpF6o86EjjQOv7lcdQ8jg0mMt2KIqPV4krYdvJDNGyZUjQ==",
   "success": true,
-  "projectFilePath": "C:\\Users\\Lucas\\Desktop\\apicsharp\\tests\\CreditoService.Tests\\CreditoService.Tests.csproj",
+  "projectFilePath": "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\tests\\CreditoService.Tests\\CreditoService.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Lucas\\.nuget\\packages\\confluent.kafka\\2.4.0\\confluent.kafka.2.4.0.nupkg.sha512",
     "C:\\Users\\Lucas\\.nuget\\packages\\coverlet.collector\\6.0.0\\coverlet.collector.6.0.0.nupkg.sha512",

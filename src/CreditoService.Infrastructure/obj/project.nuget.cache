@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "iCsdVkNpELpNiPmGuLc7CFitu359vtOZZ8Tu6jgdXQ1CUdW12IHAaM7ckwrDaDgJ92yiziRLXuRIM+Pv3wjAWQ==",
+  "dgSpecHash": "SqqFfKEB4o0qaXHc0MRTZ3lkgTAcMu0T4UJb20f+GS7FInw6rVOKSdBCmM0IqiB1kECs+3BpCP4H30bK1zEcdQ==",
   "success": true,
-  "projectFilePath": "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Infrastructure\\CreditoService.Infrastructure.csproj",
+  "projectFilePath": "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Infrastructure\\CreditoService.Infrastructure.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Lucas\\.nuget\\packages\\microsoft.entityframeworkcore\\6.0.32\\microsoft.entityframeworkcore.6.0.32.nupkg.sha512",
     "C:\\Users\\Lucas\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\6.0.32\\microsoft.entityframeworkcore.abstractions.6.0.32.nupkg.sha512",

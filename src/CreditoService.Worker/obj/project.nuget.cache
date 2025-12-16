@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "COxLMNsH2DsNJWDNZVoQdeXPEijcNEEHwyS9U8ABPArj7aPXnrKo470zcR7Q+/Nfb+oUsx44L5TPP9MbE1C7kA==",
+  "dgSpecHash": "aPb/unfpkOYfXXzd14wM2FPzqSNdRWo0MhD0qvNCVDBDgfQyqMl95CKjMsFOQTUN4YUhp2Ly4cgmnvQMRQIb0Q==",
   "success": true,
-  "projectFilePath": "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Worker\\CreditoService.Worker.csproj",
+  "projectFilePath": "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Worker\\CreditoService.Worker.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Lucas\\.nuget\\packages\\confluent.kafka\\2.4.0\\confluent.kafka.2.4.0.nupkg.sha512",
     "C:\\Users\\Lucas\\.nuget\\packages\\librdkafka.redist\\2.4.0\\librdkafka.redist.2.4.0.nupkg.sha512",

@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Domain\\CreditoService.Domain.csproj",
+      "projectUniqueName": "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Domain\\CreditoService.Domain.csproj",
       "projectName": "CreditoService.Domain",
-      "projectPath": "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Domain\\CreditoService.Domain.csproj",
+      "projectPath": "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Domain\\CreditoService.Domain.csproj",
       "packagesPath": "C:\\Users\\Lucas\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Domain\\obj\\",
+      "outputPath": "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Domain\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Lucas\\AppData\\Roaming\\NuGet\\NuGet.Config"

@@ -10,3 +10,15 @@ C:\Users\Lucas\Desktop\apicsharp\src\CreditoService.Domain\obj\Debug\net6.0\Cred
 C:\Users\Lucas\Desktop\apicsharp\src\CreditoService.Domain\obj\Debug\net6.0\refint\CreditoService.Domain.dll
 C:\Users\Lucas\Desktop\apicsharp\src\CreditoService.Domain\obj\Debug\net6.0\CreditoService.Domain.pdb
 C:\Users\Lucas\Desktop\apicsharp\src\CreditoService.Domain\obj\Debug\net6.0\ref\CreditoService.Domain.dll
+C:\Users\Lucas\Desktop\apicsharpfinal\src\CreditoService.Domain\bin\Debug\net6.0\CreditoService.Domain.deps.json
+C:\Users\Lucas\Desktop\apicsharpfinal\src\CreditoService.Domain\bin\Debug\net6.0\CreditoService.Domain.dll
+C:\Users\Lucas\Desktop\apicsharpfinal\src\CreditoService.Domain\bin\Debug\net6.0\CreditoService.Domain.pdb
+C:\Users\Lucas\Desktop\apicsharpfinal\src\CreditoService.Domain\obj\Debug\net6.0\CreditoService.Domain.csproj.AssemblyReference.cache
+C:\Users\Lucas\Desktop\apicsharpfinal\src\CreditoService.Domain\obj\Debug\net6.0\CreditoService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lucas\Desktop\apicsharpfinal\src\CreditoService.Domain\obj\Debug\net6.0\CreditoService.Domain.AssemblyInfoInputs.cache
+C:\Users\Lucas\Desktop\apicsharpfinal\src\CreditoService.Domain\obj\Debug\net6.0\CreditoService.Domain.AssemblyInfo.cs
+C:\Users\Lucas\Desktop\apicsharpfinal\src\CreditoService.Domain\obj\Debug\net6.0\CreditoService.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Lucas\Desktop\apicsharpfinal\src\CreditoService.Domain\obj\Debug\net6.0\CreditoService.Domain.dll
+C:\Users\Lucas\Desktop\apicsharpfinal\src\CreditoService.Domain\obj\Debug\net6.0\refint\CreditoService.Domain.dll
+C:\Users\Lucas\Desktop\apicsharpfinal\src\CreditoService.Domain\obj\Debug\net6.0\CreditoService.Domain.pdb
+C:\Users\Lucas\Desktop\apicsharpfinal\src\CreditoService.Domain\obj\Debug\net6.0\ref\CreditoService.Domain.dll

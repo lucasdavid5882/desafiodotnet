@@ -2389,11 +2389,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Worker\\CreditoService.Worker.csproj",
+      "projectUniqueName": "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Worker\\CreditoService.Worker.csproj",
       "projectName": "CreditoService.Worker",
-      "projectPath": "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Worker\\CreditoService.Worker.csproj",
+      "projectPath": "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Worker\\CreditoService.Worker.csproj",
       "packagesPath": "C:\\Users\\Lucas\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Worker\\obj\\",
+      "outputPath": "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Worker\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Lucas\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -2408,14 +2408,14 @@
         "net6.0": {
           "targetAlias": "net6.0",
           "projectReferences": {
-            "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Api\\CreditoService.Api.csproj": {
-              "projectPath": "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Api\\CreditoService.Api.csproj"
+            "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Api\\CreditoService.Api.csproj": {
+              "projectPath": "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Api\\CreditoService.Api.csproj"
             },
-            "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Domain\\CreditoService.Domain.csproj": {
-              "projectPath": "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Domain\\CreditoService.Domain.csproj"
+            "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Domain\\CreditoService.Domain.csproj": {
+              "projectPath": "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Domain\\CreditoService.Domain.csproj"
             },
-            "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Infrastructure\\CreditoService.Infrastructure.csproj": {
-              "projectPath": "C:\\Users\\Lucas\\Desktop\\apicsharp\\src\\CreditoService.Infrastructure\\CreditoService.Infrastructure.csproj"
+            "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Infrastructure\\CreditoService.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\Lucas\\Desktop\\apicsharpfinal\\src\\CreditoService.Infrastructure\\CreditoService.Infrastructure.csproj"
             }
           }
         }
